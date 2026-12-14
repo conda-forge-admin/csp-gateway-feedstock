@@ -1,14 +1,14 @@
 context:
   name: csp-gateway
-  version: "3.0.0"
+  version: "3.1.0"
 
 recipe:
   name: ${{ name|lower }}
   version: ${{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/6e/f9/83ad406986dc428bd4ced8c2a4768f50154876749a79c1f95c86a28f9c7c/csp_gateway-${{ version }}.tar.gz
-  sha256: a616e5e8b162f7a84dbb04fefec05364c969c8a19b05a388840c17b0dad976a8
+  url: https://files.pythonhosted.org/packages/14/5c/386d716b701ac9ec2c5f323be0594c7848d067bca3ec2ba55f89cc62fd4e/csp_gateway-${{ version }}.tar.gz
+  sha256: 2c848f4517f9912fe459bdd54c399d0a03a995fb236ce5ba7274e927718c19c7
 
 build:
   number: 0
